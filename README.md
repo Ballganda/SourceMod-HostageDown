@@ -2,6 +2,8 @@
 
 ## Overview
 
+"Fork" of the work started by dalto from https://forums.alliedmods.net/showthread.php?t=60056
+
 HostageDown is a lightweight SourceMod plugin for **Counter-Strike: Source** that announces when a player kills a hostage. The message is printed to chat with configurable colors, formatting, and visibility rules.
 
 The plugin is designed to be **simple, performant, and highly configurable**, with all behavior controlled via ConVars.
